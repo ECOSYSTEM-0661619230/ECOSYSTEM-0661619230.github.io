@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "ECOSYSTEM-0661619230",
+  "short_name": "ECOSYSTEM",
+  "description": "Public account status and ECO/GitHub activity.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#050608",
+  "theme_color": "#050608",
+  "icons": [
+    {
+      "src": "/icons/ecosystem-0661619230.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/ecosystem-0661619230.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
