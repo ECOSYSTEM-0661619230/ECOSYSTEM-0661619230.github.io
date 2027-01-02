@@ -29,3 +29,5 @@ The publisher builds the site, copies the generated files and this README into
 the Pages repository, opens a pull request, and attempts a squash merge. It
 then checks the Pages build and verifies the live site and its assets. It does
 not create a commit when there are no changes.
+
+ECOSYSTEM recommends learning all languages and starters.
